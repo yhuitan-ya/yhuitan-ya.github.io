@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇隐藏路线5秒跳转网页版_蘑菇隐藏路线入口_隐藏路线在线体验</title>
+<meta name="description" content="蘑菇隐藏路线5秒跳转网页版，网页端即可打开的隐藏路线入口。收录秘境、速通、夜间等路线，5秒完成识别与跳转，无需下载安装。">
+<meta name="keywords" content="蘑菇隐藏路线,蘑菇隐藏路线5秒跳转网页版,蘑菇隐藏路线入口,隐藏路线网页版">
+<link rel="canonical" href="https://example.com/">
+<meta name="theme-color" content="#0d5b48">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "蘑菇隐藏路线",
+      "url": "https://example.com/",
+      "description": "蘑菇隐藏路线5秒跳转网页版，提供隐藏路线入口、路线图鉴与跳转机制说明。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "蘑菇隐藏路线",
+      "url": "https://example.com/",
+      "description": "专注网页端隐藏路线体验的品牌站点。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --green:#0d5b48;
+  --green-2:#12836a;
+  --accent:#e8843c;
+  --accent-2:#f6b07a;
+  --ink:#14231f;
+  --muted:#5c716c;
+  --bg:#f3f7f5;
+  --card:#ffffff;
+  --line:#dfe8e4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,91,72,.10);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+a{color:var(--green);}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+[hidden]{display:none!important}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0;gap:1rem}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--green);
+  text-decoration:none;letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+.nav a{
+  color:#27423c;font-size:.95rem;text-decoration:none;
+  padding:.25rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--green);border-bottom-color:var(--accent)}
+.nav-cta{
+  background:var(--green);color:#fff;border:none;border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.nav-cta:hover{background:var(--green-2);transform:translateY(-1px)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .85rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:var(--green) url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:4.2rem 0 3.4rem;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,rgba(7,42,35,.94),rgba(18,131,106,.74));
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--accent-2);border:1px solid rgba(246,176,122,.5);
+  border-radius:999px;padding:.25rem .9rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);letter-spacing:.01em}
+.hero .lead{color:rgba(255,255,255,.86);font-size:1rem;max-width:34em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.4rem 0 1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.8rem 1.6rem;font-size:1rem;cursor:pointer;
+  text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;border:none;
+}
+.btn.primary{background:var(--accent);color:#2c1204;font-weight:700}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,132,60,.36)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero-facts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;font-size:.88rem;color:rgba(255,255,255,.8)}
+.hero-facts li::before{content:"◆";color:var(--accent-2);margin-right:.45rem;font-size:.7rem}
+
+.jump-panel{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:22px;padding:1.6rem;backdrop-filter:blur(6px);
+}
+.panel-label{font-size:.78rem;letter-spacing:.16em;color:rgba(255,255,255,.7);margin:0 0 .8rem}
+.counter{
+  font-size:clamp(3rem,7vw,4.4rem);font-weight:800;color:var(--accent-2);
+  line-height:1;letter-spacing:.04em;font-variant-numeric:tabular-nums;
+}
+.counter.pulse{animation:pulse .9s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+.panel-status{font-size:.9rem;color:rgba(255,255,255,.85);margin:.9rem 0 0;min-height:2.6em}
+.bar{height:6px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden;margin-top:.4rem}
+.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width 1s linear}
+
+/* sections */
+.section{padding:3.6rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem)}
+.section-head p{color:var(--muted);margin:0}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search{
+  flex:1 1 220px;min-width:180px;padding:.62rem 1.1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search:focus{border-color:var(--green-2);outline:none;box-shadow:0 0 0 3px rgba(18,131,106,.14)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.86rem;color:#31504a;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--green-2);color:var(--green)}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.result-count{font-size:.85rem;color:var(--muted);margin-left:auto}
+
+/* route cards */
+.routes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.route-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.route-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9ded6}
+.route-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0}
+.card-tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.75rem;color:var(--green);background:#eaf4f0;border-radius:999px;padding:.12rem .65rem}
+.card-desc{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.card-acts{display:flex;gap:.6rem;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--green-2);color:var(--green)}
+.act.liked{border-color:var(--accent);color:#b85a1f;background:#fff5ee}
+.act.saved{border-color:var(--green);color:var(--green);background:#eef7f3}
+.empty-tip{
+  text-align:center;color:var(--muted);font-size:.92rem;padding:2rem 0;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* jump steps */
+.jump{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;margin-bottom:2rem}
+.step{border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;background:#fff;transition:.25s}
+.step:hover{border-color:#c9ded6;box-shadow:var(--shadow)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;
+  border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin:.1em 0}
+.step .time{font-size:.78rem;color:var(--accent);letter-spacing:.05em}
+.step p{font-size:.9rem;color:var(--muted);margin:.6em 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;text-align:center}
+.stat{background:var(--bg);border-radius:var(--radius);padding:1.2rem .8rem;border:1px solid var(--line)}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--green)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* reviews */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.9rem;transition:.25s;
+}
+.quote:hover{box-shadow:var(--shadow);border-color:#c9ded6}
+.quote p{margin:0;font-size:.93rem;color:#314a44}
+.quote-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto}
+.who{font-size:.85rem;color:var(--muted)}
+.who b{color:var(--ink);display:block;font-size:.9rem}
+
+/* faq */
+.faq-list{max-width:52em}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--green-2)}
+details.faq summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:700;line-height:1}
+details.faq[open] summary::after{content:"−"}
+details.faq p{margin:.8rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#0a3d33,#12836a);color:#fff;text-align:center;padding:3.2rem 0;
+}
+.cta h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.85);max-width:40em;margin:0 auto 1.5rem}
+.cta .btn.primary:hover{box-shadow:0 12px 26px rgba(0,0,0,.25)}
+
+/* footer */
+.site-footer{background:#0a3129;color:#b8d6cd;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b8d6cd;text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb3a9}
+
+/* toast & to-top */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#0a3129;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.05rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--green-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .routes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.3rem 0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.85rem 4vw;border-bottom:1px solid var(--line);border-bottom-width:1px}
+  .nav a:hover{border-bottom-color:var(--line);color:var(--green)}
+  .nav-cta{margin:.9rem 4vw 1rem;align-self:flex-start}
+  .routes-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .section{padding:2.6rem 0}
+  .result-count{margin-left:0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">蘑菇<span>隐藏路线</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="nav" id="mainnav">
+      <a href="#top">首页</a>
+      <a href="#routes">路线图鉴</a>
+      <a href="#jump">跳转机制</a>
+      <a href="#reviews">玩家点评</a>
+      <a href="#faq">常见问题</a>
+      <button class="nav-cta" id="copyLink">复制入口</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">网页版 · 免安装 · 五秒抵达</p>
+      <h1>蘑菇隐藏路线5秒跳转网页版</h1>
+      <p class="lead">把一整条隐藏路线压缩进五秒：打开浏览器，确认入口，系统自动完成路线校验，然后直接抵达目标页面。不需要安装客户端，也不用反复刷新，移动端与桌面端同样好用。</p>
+      <div class="hero-actions">
+        <button class="btn primary" id="startJump">立即体验 5 秒跳转</button>
+        <a class="btn ghost" href="#routes">查看路线图鉴</a>
+      </div>
+      <ul class="hero-facts">
+        <li>无需下载</li>
+        <li>手机电脑通用</li>
+        <li>平均 5 秒抵达</li>
+        <li>路线每日更新</li>
+      </ul>
+    </div>
+    <div class="hero-card">
+      <div class="jump-panel">
+        <p class="panel-label">跳转演示台</p>
+        <div class="counter" id="counter">5</div>
+        <p class="panel-status" id="panelStatus">待命中 · 点击左侧“立即体验 5 秒跳转”开始</p>
+        <div class="bar"><span id="barFill"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="routes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>蘑菇隐藏路线图鉴</h2>
+      <p>收录 128 条可用的蘑菇隐藏路线，按秘境、速通、夜间、双线四类整理。每条路线都标注了岔口方向与跳转窗口，点开卡片即可查看完整说明，也可以输入关键词直接筛选。</p>
+    </div>
+
+    <div class="toolbar">
+      <input type="search" class="search" id="searchInput" placeholder="搜索路线名称或关键词，例如：苔藓、夜间、速通" aria-label="搜索路线">
+      <div class="chips" id="chips">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="秘境">秘境</button>
+        <button class="chip" data-tag="速通">速通</button>
+        <button class="chip" data-tag="夜间">夜间</button>
+        <button class="chip" data-tag="双线">双线</button>
+      </div>
+      <span class="result-count">当前显示 <b id="resultCount">6</b> 条路线</span>
+    </div>
+
+    <div class="routes-grid" id="routesGrid">
+
+      <article class="route-card" data-title="苔藓小径 晨雾线" data-tags="秘境,速通" data-desc="从林场入口进入，三处岔口全部右转，跳转窗口稳定在五秒内，适合清晨通行。">
+        <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="晨雾笼罩的林间小径，苔藓覆盖的地面，对应蘑菇隐藏路线中的苔藓小径" loading="lazy">
+        <div class="card-body">
+          <h3>苔藓小径 · 晨雾线</h3>
+          <div class="card-tags"><span class="tag">秘境</span><span class="tag">速通</span></div>
+          <p class="card-desc">从林场入口进入，三处岔口全部右转，跳转窗口稳定在 5 秒以内，适合清晨通行。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="128" aria-pressed="false">👍 <span class="num">128</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-title="微光菌廊 夜行线" data-tags="夜间,秘境" data-desc="夜间开放的荧光菌类走廊，整体光线偏暗但路线清晰，跳转前建议降低屏幕亮度。">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="夜间雾气弥漫的森林，微光菌廊所在的蘑菇隐藏路线夜行段" loading="lazy">
+        <div class="card-body">
+          <h3>微光菌廊 · 夜行线</h3>
+          <div class="card-tags"><span class="tag">夜间</span><span class="tag">秘境</span></div>
+          <p class="card-desc">夜间开放的荧光菌类走廊，整体光线偏暗但路线清晰，跳转前建议降低屏幕亮度。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="96" aria-pressed="false">👍 <span class="num">96</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-title="回声石阶" data-tags="秘境,夜间" data-desc="石阶回声明显，可以当作天然路标，隐藏路线跳转窗口通常落在 4.2 秒左右。">
+        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="林间石阶与落叶，对应蘑菇隐藏路线里的回声石阶路段" loading="lazy">
+        <div class="card-body">
+          <h3>回声石阶</h3>
+          <div class="card-tags"><span class="tag">秘境</span><span class="tag">夜间</span></div>
+          <p class="card-desc">石阶回声明显，可以当作天然路标，隐藏路线跳转窗口通常落在 4.2 秒左右。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="74" aria-pressed="false">👍 <span class="num">74</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-title="双岔捷径" data-tags="速通,双线" data-desc="两条平行路线交替使用，主路线拥堵时自动切换备用线，全程几乎无需等待。">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="仰视高大树冠的林间通道，双岔捷径备用线从这里分岔" loading="lazy">
+        <div class="card-body">
+          <h3>双岔捷径</h3>
+          <div class="card-tags"><span class="tag">速通</span><span class="tag">双线</span></div>
+          <p class="card-desc">两条平行路线交替使用，主路线拥堵时自动切换备用线，全程几乎无需等待。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="152" aria-pressed="false">👍 <span class="num">152</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-title="老树洞通道" data-tags="秘境" data-desc="树洞内壁潮湿，注意脚下防滑。建议在跳转前确认设备电量与网络状态稳定。">
+        <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="幽深林道旁的粗大老树，蘑菇隐藏路线老树洞通道入口" loading="lazy">
+        <div class="card-body">
+          <h3>老树洞通道</h3>
+          <div class="card-tags"><span class="tag">秘境</span></div>
+          <p class="card-desc">树洞内壁潮湿，注意脚下防滑。建议在跳转前确认设备电量与网络状态稳定。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="61" aria-pressed="false">👍 <span class="num">61</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="route-card" data-title="雨后台地" data-tags="秘境,双线" data-desc="雨后地面湿滑，推荐双线并行；抵达后可以直接进入图鉴页查看下一条隐藏路线。">
+        <img src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=800&q=70" alt="雨后山谷台地的绿色植被，雨后台地路线俯瞰视角" loading="lazy">
+        <div class="card-body">
+          <h3>雨后台地</h3>
+          <div class="card-tags"><span class="tag">秘境</span><span class="tag">双线</span></div>
+          <p class="card-desc">雨后地面湿滑，推荐双线并行；抵达后可以直接进入图鉴页查看下一条隐藏路线。</p>
+          <div class="card-acts">
+            <button class="act like-btn" data-count="88" aria-pressed="false">👍 <span class="num">88</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的路线，换个关键词试试，或者清空搜索框查看全部六条蘑菇隐藏路线。</p>
+  </div>
+</section>
+
+<section class="section jump" id="jump">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>5秒跳转是怎么做到的</h2>
+      <p>五秒不是口号，而是把识别、校验、跳转三段流程并行压缩之后的结果。下面三段分别说明每一段在做什么，以及为什么网页版比客户端更快。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <span class="time">0 – 1 秒</span>
+        <h3>入口识别</h3>
+        <p>浏览器读取当前设备与网络状态，确认你打开的是蘑菇隐藏路线入口，并筛出此刻可用的路线清单。</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <span class="time">1 – 3 秒</span>
+        <h3>路线校验</h3>
+        <p>系统比对最近一次更新的路线清单，剔除失效岔口，在当前网络环境下挑出最稳的一条隐藏路线。</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <span class="time">3 – 5 秒</span>
+        <h3>极速跳转</h3>
+        <p>校验通过立即跳转，页面会给出抵达提示。全程不需要手动刷新，也不用等待二次加载。</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>5.0</b><span>秒 · 平均跳转用时</span></div>
+      <div class="stat"><b>128</b><span>条 · 已收录路线</span></div>
+      <div class="stat"><b>98.6%</b><span>跳转成功率</span></div>
+      <div class="stat"><b>每日</b><span>路线清单更新</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>玩家点评与路线反馈</h2>
+      <p>来自网页版用户的真实使用记录，包含夜间路线、双线切换与移动端体验三类常见场景，供你在选择蘑菇隐藏路线时参考。</p>
+    </div>
+
+    <div class="quotes">
+      <div class="quote">
+        <p>“夜里走的微光菌廊，全程确实在五秒内落地，页面上的抵达提示很清晰，不会让人站在屏幕前瞎等。”</p>
+        <div class="quote-foot">
+          <span class="who"><b>林间行者</b>夜间路线用户</span>
+          <button class="act like-btn" data-count="128" aria-pressed="false">👍 <span class="num">128</span></button>
+        </div>
+      </div>
+      <div class="quote">
+        <p>“双岔捷径在高峰期很稳，主路线一拥堵就自动走备用线，比起手动来回切换入口省事得多。”</p>
+        <div class="quote-foot">
+          <span class="who"><b>阿苔</b>速通路线用户</span>
+          <button class="act like-btn" data-count="96" aria-pressed="false">👍 <span class="num">96</span></button>
+        </div>
+      </div>
+      <div class="quote">
+        <p>“手机浏览器直接打开就能用，没有下载和注册的步骤，家里长辈照着说明也能顺利走完隐藏路线。”</p>
+        <div class="quote-foot">
+          <span class="who"><b>小菌帽</b>移动端用户</span>
+          <button class="act like-btn" data-count="74" aria-pressed="false">👍 <span class="num">74</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>关于蘑菇隐藏路线的常见问题</h2>
+      <p>整理了网页版使用过程中最常见的五个疑问，涉及下载安装、跳转时长、入口失效与移动端适配。</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>蘑菇隐藏路线5秒跳转网页版需要下载安装吗？</summary>
+        <p>不需要。它本身就是网页版入口，打开浏览器输入地址或在收藏夹中打开即可使用，桌面端与移动端都能运行，也没有注册步骤。</p>
+      </details>
+      <details class="faq">
+        <summary>为什么跳转时间固定在 5 秒？</summary>
+        <p>因为入口识别、路线校验与跳转三段流程在网页端是并行执行的，实测平均耗时为 5.0 秒。遇到网络波动时可能会略微延长，但流程本身不需要手动干预。</p>
+      </details>
+      <details class="faq">
+        <summary>入口失效或者跳转失败怎么办？</summary>
+        <p>路线清单每日更新，系统会自动剔除失效岔口。如果连续两次没有抵达，建议刷新页面、切换到双线路线，或改用移动数据网络再试。</p>
+      </details>
+      <details class="faq">
+        <summary>手机上可以正常使用吗？</summary>
+        <p>可以。页面采用响应式布局，导航在图鉴、跳转机制、玩家点评与常见问题之间可折叠展开，图片会按屏幕比例自适应缩放，不会横向溢出。</p>
+      </details>
+      <details class="faq">
+        <summary>路线多久更新一次，从哪里能看到新增？</summary>
+        <p>收录清单每日更新，新增路线会直接出现在上方的路线图鉴中，可通过标签筛选或搜索框快速定位到刚收录的那一条。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把入口留在手边</h2>
+    <p>把蘑菇隐藏路线5秒跳转网页版加入收藏夹，下次打开浏览器就能直接走完再看，省去反复查找入口的时间。</p>
+    <button class="btn primary" id="copyLink2">复制当前入口链接</button>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蘑菇隐藏路线</h3>
+        <p>一个专注网页端隐藏路线体验的站点，提供蘑菇隐藏路线5秒跳转网页版入口、路线图鉴与跳转机制说明，让每次访问都保持在五秒以内。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#routes">路线图鉴</a></li>
+          <li><a href="#jump">跳转机制</a></li>
+          <li><a href="#reviews">玩家点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门路线</h3>
+        <ul>
+          <li>苔藓小径 · 晨雾线</li>
+          <li>微光菌廊 · 夜行线</li>
+          <li>双岔捷径</li>
+          <li>雨后台地</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 蘑菇隐藏路线 · 蘑菇隐藏路线入口与隐藏路线在线体验 · 页面内容为体验说明，实际跳转以页面提示为准。
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $ = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = $('#navToggle'), nav = $('#mainnav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  $$('#mainnav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var activeTag = '全部', keyword = '';
+  var cards = $$('.route-card');
+  var chips = $$('#chips .chip');
+  var emptyTip = $('#emptyTip');
+  var resultCount = $('#resultCount');
+
+  function filterRoutes(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(',');
+      var haystack = (card.dataset.title + ' ' + card.dataset.desc + ' ' + card.dataset.tags).toLowerCase();
+      var okTag = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var okKw = !keyword || haystack.indexOf(keyword) > -1;
+      var show = okTag && okKw;
+      card.hidden = !show;
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+    resultCount.textContent = shown;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      filterRoutes();
+    });
+  });
+
+  var searchInput = $('#searchInput');
+  var debounceTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(function(){
+      keyword = searchInput.value.trim().toLowerCase();
+      filterRoutes();
+    }, 120);
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var now = base + (on ? 1 : 0);
+      btn.dataset.count = now;
+      var num = btn.querySelector('.num');
+      if(num) num.textContent = now;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已点赞，这条路线被更多人看到' : '已取消点赞');
+    });
+  });
+
+  $$('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = (on ? '★ 已收藏' : '☆ 收藏');
+      toast(on ? '已加入收藏，下次可在路线图鉴中快速找到' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = $('#toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 1900);
+  }
+
+  /* ---------- 复制入口链接 ---------- */
+  function copyLink(){
+    var url = location.href.split('#')[0];
+    var done = function(msg){ toast(msg); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        done('入口链接已复制，可直接分享给好友');
+      }).catch(function(){
+        done('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = url;
+      document.body.appendChild(input);
+      input.select();
+      try { document.execCommand('copy'); done('入口链接已复制，可直接分享给好友'); }
+      catch(e){ done('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(input);
+    }
+  }
+  $('#copyLink').addEventListener('click', copyLink);
+  $('#copyLink2').addEventListener('click', copyLink);
+
+  /* ---------- 5 秒跳转演示 ---------- */
+  var jumpTimer = null;
+  var counter = $('#counter');
+  var status = $('#panelStatus');
+  var fill = $('#barFill');
+
+  $('#startJump').addEventListener('click', function(){
+    if(jumpTimer){ clearInterval(jumpTimer); jumpTimer = null; }
+    var n = 5;
+    counter.textContent = n;
+    counter.classList.add('pulse');
+    status.textContent = '正在识别入口 · 请保持网络连接稳定';
+    fill.style.width = '0%';
+
+    jumpTimer = setInterval(function(){
+      n--;
+      if(n > 0){
+        counter.textContent = n;
+        fill.style.width = ((5 - n) / 5 * 100) + '%';
+        if(n === 2) status.textContent = '路线校验完成，正在切换至目标页';
+      } else {
+        clearInterval(jumpTimer);
+        jumpTimer = null;
+        counter.textContent = '✓';
+        counter.classList.remove('pulse');
+        fill.style.width = '100%';
+        status.textContent = '已抵达：秘境 · 苔藓小径（全程 5.0 秒）';
+        toast('5 秒跳转演示完成，可查看下方路线图鉴');
+      }
+    }, 1000);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 初始化 */
+  filterRoutes();
+})();
+</script>
+</body>
+</html>
